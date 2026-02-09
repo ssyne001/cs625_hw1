@@ -1,1 +1,3 @@
 hello!
+this is a message that came from my PC. i cloned the repo locally and all that.
+for a simple text file, this would be a lot easier on github itself.
